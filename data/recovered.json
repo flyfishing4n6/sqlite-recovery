@@ -1,0 +1,1166 @@
+[
+  {
+    "table": "messages",
+    "rowid": 81,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      81,
+      1,
+      3,
+      "Lunch at the new place by the lab?",
+      1700002997,
+      1
+    ],
+    "named": {
+      "id": 81,
+      "thread_id": 1,
+      "sender_id": 3,
+      "body": "Lunch at the new place by the lab?",
+      "ts": 1700002997,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 82,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      82,
+      2,
+      4,
+      "Can't today, writing up findings.",
+      1700003034,
+      1
+    ],
+    "named": {
+      "id": 82,
+      "thread_id": 2,
+      "sender_id": 4,
+      "body": "Can't today, writing up findings.",
+      "ts": 1700003034,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 83,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      83,
+      3,
+      5,
+      "No worries, rain check.",
+      1700003071,
+      1
+    ],
+    "named": {
+      "id": 83,
+      "thread_id": 3,
+      "sender_id": 5,
+      "body": "No worries, rain check.",
+      "ts": 1700003071,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 84,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      84,
+      4,
+      6,
+      "Did you see the WAL behaviour I flagged?",
+      1700003108,
+      1
+    ],
+    "named": {
+      "id": 84,
+      "thread_id": 4,
+      "sender_id": 6,
+      "body": "Did you see the WAL behaviour I flagged?",
+      "ts": 1700003108,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 85,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      85,
+      1,
+      1,
+      "The superseded frames still had the rows.",
+      1700003145,
+      1
+    ],
+    "named": {
+      "id": 85,
+      "thread_id": 1,
+      "sender_id": 1,
+      "body": "The superseded frames still had the rows.",
+      "ts": 1700003145,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 86,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      86,
+      2,
+      2,
+      "That's going straight in the report.",
+      1700003182,
+      1
+    ],
+    "named": {
+      "id": 86,
+      "thread_id": 2,
+      "sender_id": 2,
+      "body": "That's going straight in the report.",
+      "ts": 1700003182,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 87,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      87,
+      3,
+      3,
+      "Re-run the carve with the new signatures.",
+      1700003219,
+      1
+    ],
+    "named": {
+      "id": 87,
+      "thread_id": 3,
+      "sender_id": 3,
+      "body": "Re-run the carve with the new signatures.",
+      "ts": 1700003219,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 88,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      88,
+      4,
+      4,
+      "Results look clean, no false positives.",
+      1700003256,
+      1
+    ],
+    "named": {
+      "id": 88,
+      "thread_id": 4,
+      "sender_id": 4,
+      "body": "Results look clean, no false positives.",
+      "ts": 1700003256,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 89,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      89,
+      1,
+      5,
+      "Approved the PR, nice work.",
+      1700003293,
+      1
+    ],
+    "named": {
+      "id": 89,
+      "thread_id": 1,
+      "sender_id": 5,
+      "body": "Approved the PR, nice work.",
+      "ts": 1700003293,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 90,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      90,
+      2,
+      6,
+      "Coffee before the standup?",
+      1700003330,
+      1
+    ],
+    "named": {
+      "id": 90,
+      "thread_id": 2,
+      "sender_id": 6,
+      "body": "Coffee before the standup?",
+      "ts": 1700003330,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 91,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      91,
+      3,
+      1,
+      "Closing the ticket, thanks all.",
+      1700003367,
+      1
+    ],
+    "named": {
+      "id": 91,
+      "thread_id": 3,
+      "sender_id": 1,
+      "body": "Closing the ticket, thanks all.",
+      "ts": 1700003367,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 92,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      92,
+      4,
+      2,
+      "Backup of the evidence drive is done.",
+      1700003404,
+      1
+    ],
+    "named": {
+      "id": 92,
+      "thread_id": 4,
+      "sender_id": 2,
+      "body": "Backup of the evidence drive is done.",
+      "ts": 1700003404,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 93,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      93,
+      1,
+      3,
+      "Timeline lines up with the logs.",
+      1700003441,
+      1
+    ],
+    "named": {
+      "id": 93,
+      "thread_id": 1,
+      "sender_id": 3,
+      "body": "Timeline lines up with the logs.",
+      "ts": 1700003441,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 94,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      94,
+      2,
+      4,
+      "Let's sync after the review.",
+      1700003478,
+      1
+    ],
+    "named": {
+      "id": 94,
+      "thread_id": 2,
+      "sender_id": 4,
+      "body": "Let's sync after the review.",
+      "ts": 1700003478,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 95,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      95,
+      3,
+      5,
+      "Pushed the fix, please retest.",
+      1700003515,
+      1
+    ],
+    "named": {
+      "id": 95,
+      "thread_id": 3,
+      "sender_id": 5,
+      "body": "Pushed the fix, please retest.",
+      "ts": 1700003515,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 96,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      96,
+      4,
+      6,
+      "Heading out, talk tomorrow.",
+      1700003552,
+      1
+    ],
+    "named": {
+      "id": 96,
+      "thread_id": 4,
+      "sender_id": 6,
+      "body": "Heading out, talk tomorrow.",
+      "ts": 1700003552,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 97,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      97,
+      1,
+      1,
+      "Are we still on for the demo tomorrow?",
+      1700003589,
+      1
+    ],
+    "named": {
+      "id": 97,
+      "thread_id": 1,
+      "sender_id": 1,
+      "body": "Are we still on for the demo tomorrow?",
+      "ts": 1700003589,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 98,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      98,
+      2,
+      2,
+      "Yep, 10am. I'll bring the test device.",
+      1700003626,
+      1
+    ],
+    "named": {
+      "id": 98,
+      "thread_id": 2,
+      "sender_id": 2,
+      "body": "Yep, 10am. I'll bring the test device.",
+      "ts": 1700003626,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 99,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      99,
+      3,
+      3,
+      "Did the disk image finish acquiring?",
+      1700003663,
+      1
+    ],
+    "named": {
+      "id": 99,
+      "thread_id": 3,
+      "sender_id": 3,
+      "body": "Did the disk image finish acquiring?",
+      "ts": 1700003663,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 100,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      100,
+      4,
+      4,
+      "Hash verified, chain of custody logged.",
+      1700003700,
+      1
+    ],
+    "named": {
+      "id": 100,
+      "thread_id": 4,
+      "sender_id": 4,
+      "body": "Hash verified, chain of custody logged.",
+      "ts": 1700003700,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 101,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      101,
+      1,
+      5,
+      "Delete the scratch copy when you're done.",
+      1700003737,
+      1
+    ],
+    "named": {
+      "id": 101,
+      "thread_id": 1,
+      "sender_id": 5,
+      "body": "Delete the scratch copy when you're done.",
+      "ts": 1700003737,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 102,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      102,
+      2,
+      6,
+      "Reminder: parser review at 3pm.",
+      1700003774,
+      1
+    ],
+    "named": {
+      "id": 102,
+      "thread_id": 2,
+      "sender_id": 6,
+      "body": "Reminder: parser review at 3pm.",
+      "ts": 1700003774,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 103,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      103,
+      3,
+      1,
+      "Can you share the freelist notes?",
+      1700003811,
+      1
+    ],
+    "named": {
+      "id": 103,
+      "thread_id": 3,
+      "sender_id": 1,
+      "body": "Can you share the freelist notes?",
+      "ts": 1700003811,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 104,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      104,
+      4,
+      2,
+      "Sent them to the shared drive.",
+      1700003848,
+      1
+    ],
+    "named": {
+      "id": 104,
+      "thread_id": 4,
+      "sender_id": 2,
+      "body": "Sent them to the shared drive.",
+      "ts": 1700003848,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 105,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      105,
+      1,
+      3,
+      "Lunch at the new place by the lab?",
+      1700003885,
+      1
+    ],
+    "named": {
+      "id": 105,
+      "thread_id": 1,
+      "sender_id": 3,
+      "body": "Lunch at the new place by the lab?",
+      "ts": 1700003885,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 106,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      106,
+      2,
+      4,
+      "Can't today, writing up findings.",
+      1700003922,
+      1
+    ],
+    "named": {
+      "id": 106,
+      "thread_id": 2,
+      "sender_id": 4,
+      "body": "Can't today, writing up findings.",
+      "ts": 1700003922,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 107,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      107,
+      3,
+      5,
+      "No worries, rain check.",
+      1700003959,
+      1
+    ],
+    "named": {
+      "id": 107,
+      "thread_id": 3,
+      "sender_id": 5,
+      "body": "No worries, rain check.",
+      "ts": 1700003959,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 108,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      108,
+      4,
+      6,
+      "Did you see the WAL behaviour I flagged?",
+      1700003996,
+      1
+    ],
+    "named": {
+      "id": 108,
+      "thread_id": 4,
+      "sender_id": 6,
+      "body": "Did you see the WAL behaviour I flagged?",
+      "ts": 1700003996,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 109,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      109,
+      1,
+      1,
+      "The superseded frames still had the rows.",
+      1700004033,
+      1
+    ],
+    "named": {
+      "id": 109,
+      "thread_id": 1,
+      "sender_id": 1,
+      "body": "The superseded frames still had the rows.",
+      "ts": 1700004033,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 110,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      110,
+      2,
+      2,
+      "That's going straight in the report.",
+      1700004070,
+      1
+    ],
+    "named": {
+      "id": 110,
+      "thread_id": 2,
+      "sender_id": 2,
+      "body": "That's going straight in the report.",
+      "ts": 1700004070,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 111,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      111,
+      3,
+      3,
+      "Re-run the carve with the new signatures.",
+      1700004107,
+      1
+    ],
+    "named": {
+      "id": 111,
+      "thread_id": 3,
+      "sender_id": 3,
+      "body": "Re-run the carve with the new signatures.",
+      "ts": 1700004107,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 112,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      112,
+      4,
+      4,
+      "Results look clean, no false positives.",
+      1700004144,
+      1
+    ],
+    "named": {
+      "id": 112,
+      "thread_id": 4,
+      "sender_id": 4,
+      "body": "Results look clean, no false positives.",
+      "ts": 1700004144,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 113,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      113,
+      1,
+      5,
+      "Approved the PR, nice work.",
+      1700004181,
+      1
+    ],
+    "named": {
+      "id": 113,
+      "thread_id": 1,
+      "sender_id": 5,
+      "body": "Approved the PR, nice work.",
+      "ts": 1700004181,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 114,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      114,
+      2,
+      6,
+      "Coffee before the standup?",
+      1700004218,
+      1
+    ],
+    "named": {
+      "id": 114,
+      "thread_id": 2,
+      "sender_id": 6,
+      "body": "Coffee before the standup?",
+      "ts": 1700004218,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 115,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      115,
+      3,
+      1,
+      "Closing the ticket, thanks all.",
+      1700004255,
+      1
+    ],
+    "named": {
+      "id": 115,
+      "thread_id": 3,
+      "sender_id": 1,
+      "body": "Closing the ticket, thanks all.",
+      "ts": 1700004255,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 116,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      116,
+      4,
+      2,
+      "Backup of the evidence drive is done.",
+      1700004292,
+      1
+    ],
+    "named": {
+      "id": 116,
+      "thread_id": 4,
+      "sender_id": 2,
+      "body": "Backup of the evidence drive is done.",
+      "ts": 1700004292,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 117,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      117,
+      1,
+      3,
+      "Timeline lines up with the logs.",
+      1700004329,
+      1
+    ],
+    "named": {
+      "id": 117,
+      "thread_id": 1,
+      "sender_id": 3,
+      "body": "Timeline lines up with the logs.",
+      "ts": 1700004329,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 118,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      118,
+      2,
+      4,
+      "Let's sync after the review.",
+      1700004366,
+      1
+    ],
+    "named": {
+      "id": 118,
+      "thread_id": 2,
+      "sender_id": 4,
+      "body": "Let's sync after the review.",
+      "ts": 1700004366,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 119,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      119,
+      3,
+      5,
+      "Pushed the fix, please retest.",
+      1700004403,
+      1
+    ],
+    "named": {
+      "id": 119,
+      "thread_id": 3,
+      "sender_id": 5,
+      "body": "Pushed the fix, please retest.",
+      "ts": 1700004403,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 120,
+    "status": "deleted",
+    "source": "freelist-leaf",
+    "page": 5,
+    "file_offset": 16384,
+    "values": [
+      120,
+      4,
+      6,
+      "Heading out, talk tomorrow.",
+      1700004440,
+      1
+    ],
+    "named": {
+      "id": 120,
+      "thread_id": 4,
+      "sender_id": 6,
+      "body": "Heading out, talk tomorrow.",
+      "ts": 1700004440,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 80,
+    "status": "deleted",
+    "source": "freelist-trunk-tail",
+    "page": 4,
+    "file_offset": 15101,
+    "values": [
+      80,
+      4,
+      2,
+      "Sent them to the shared drive.",
+      1700002960,
+      1
+    ],
+    "named": {
+      "id": 80,
+      "thread_id": 4,
+      "sender_id": 2,
+      "body": "Sent them to the shared drive.",
+      "ts": 1700002960,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 79,
+    "status": "deleted",
+    "source": "freelist-trunk-tail",
+    "page": 4,
+    "file_offset": 15146,
+    "values": [
+      79,
+      3,
+      1,
+      "Can you share the freelist notes?",
+      1700002923,
+      1
+    ],
+    "named": {
+      "id": 79,
+      "thread_id": 3,
+      "sender_id": 1,
+      "body": "Can you share the freelist notes?",
+      "ts": 1700002923,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 78,
+    "status": "deleted",
+    "source": "freelist-trunk-tail",
+    "page": 4,
+    "file_offset": 15193,
+    "values": [
+      78,
+      2,
+      6,
+      "Reminder: parser review at 3pm.",
+      1700002886,
+      1
+    ],
+    "named": {
+      "id": 78,
+      "thread_id": 2,
+      "sender_id": 6,
+      "body": "Reminder: parser review at 3pm.",
+      "ts": 1700002886,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 77,
+    "status": "deleted",
+    "source": "freelist-trunk-tail",
+    "page": 4,
+    "file_offset": 15239,
+    "values": [
+      77,
+      1,
+      5,
+      "Delete the scratch copy when you're done.",
+      1700002849,
+      1
+    ],
+    "named": {
+      "id": 77,
+      "thread_id": 1,
+      "sender_id": 5,
+      "body": "Delete the scratch copy when you're done.",
+      "ts": 1700002849,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 76,
+    "status": "deleted",
+    "source": "freelist-trunk-tail",
+    "page": 4,
+    "file_offset": 15294,
+    "values": [
+      76,
+      4,
+      4,
+      "Hash verified, chain of custody logged.",
+      1700002812,
+      1
+    ],
+    "named": {
+      "id": 76,
+      "thread_id": 4,
+      "sender_id": 4,
+      "body": "Hash verified, chain of custody logged.",
+      "ts": 1700002812,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 75,
+    "status": "deleted",
+    "source": "freelist-trunk-tail",
+    "page": 4,
+    "file_offset": 15348,
+    "values": [
+      75,
+      3,
+      3,
+      "Did the disk image finish acquiring?",
+      1700002775,
+      1
+    ],
+    "named": {
+      "id": 75,
+      "thread_id": 3,
+      "sender_id": 3,
+      "body": "Did the disk image finish acquiring?",
+      "ts": 1700002775,
+      "is_read": 1
+    }
+  },
+  {
+    "table": "contacts",
+    "rowid": null,
+    "status": "deleted",
+    "source": "freeblock",
+    "page": 3,
+    "file_offset": 9853,
+    "values": [
+      28276,
+      " them to the shared drive.eT\u0000\b\u0000\u0000\u0005\ufffd\u0001",
+      "\tO\u0004\t\u0003Can you share the freelist notes?eS\ufffd\ufffd\u0000\u0000"
+    ],
+    "named": {
+      "id": 28276,
+      "name": " them to the shared drive.eT\u0000\b\u0000\u0000\u0005\ufffd\u0001",
+      "phone": "\tO\u0004\t\u0003Can you share the freelist notes?eS\ufffd\ufffd\u0000\u0000"
+    }
+  },
+  {
+    "table": "contacts",
+    "rowid": null,
+    "status": "deleted",
+    "source": "freeblock",
+    "page": 3,
+    "file_offset": 11014,
+    "values": [
+      28276,
+      " them to the shared drive.eS\ufffd\ufffd\u0000\u0000\u0000\ufffd\u0001",
+      "\tO\u0004\t\u0003Can you share the freelist notes?eS\ufffdk\u0000\u0000"
+    ],
+    "named": {
+      "id": 28276,
+      "name": " them to the shared drive.eS\ufffd\ufffd\u0000\u0000\u0000\ufffd\u0001",
+      "phone": "\tO\u0004\t\u0003Can you share the freelist notes?eS\ufffdk\u0000\u0000"
+    }
+  },
+  {
+    "table": "messages",
+    "rowid": 300,
+    "status": "deleted",
+    "source": "wal-frame",
+    "page": 3,
+    "file_offset": 0,
+    "values": [
+      300,
+      1,
+      1,
+      "WAL: secret plan, do not log",
+      5000,
+      0
+    ],
+    "named": {
+      "id": 300,
+      "thread_id": 1,
+      "sender_id": 1,
+      "body": "WAL: secret plan, do not log",
+      "ts": 5000,
+      "is_read": 0
+    }
+  }
+]

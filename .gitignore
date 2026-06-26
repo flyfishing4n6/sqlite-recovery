@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# SQLite transient shared-memory file (regenerated; not part of the artifact).
+# The committed data/chat_demo.db and data/chat_demo.db-wal ARE tracked on
+# purpose (see DATA_PROVENANCE.md), so they are not ignored here.
+*.db-shm

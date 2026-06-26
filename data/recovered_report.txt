@@ -1,0 +1,559 @@
+Database page size : 4096
+Pages in file      : 5
+Freelist pages     : 2
+WAL frames scanned : 2
+
+Tables (live):
+  contacts                 4 live rows  cols=['id', 'name', 'phone']
+  messages                30 live rows  cols=['id', 'thread_id', 'sender_id', 'body', 'ts', 'is_read']
+
+Recovered 49 deleted record(s) (30 live shadow(s) also seen):
+------------------------------------------------------------------------------
+[DEL] contacts rowid=? src=freeblock pg=3 @0x267d
+        id            = 28276
+        name          = ' them to the shared drive.eT\x00\x08\x00\x00\x05�\x01'
+        phone         = '\tO\x04\t\x03Can you share the freelist notes?eS��\x00\x00'
+[DEL] contacts rowid=? src=freeblock pg=3 @0x2b06
+        id            = 28276
+        name          = ' them to the shared drive.eS��\x00\x00\x00�\x01'
+        phone         = '\tO\x04\t\x03Can you share the freelist notes?eS�k\x00\x00'
+[live] messages rowid=1 src=freelist-trunk-tail pg=4 @0x3fcd
+        id            = 1
+        thread_id     = 1
+        sender_id     = 1
+        body          = 'Are we still on for the demo tomorrow?'
+        ts            = 1700000037
+        is_read       = 1
+[live] messages rowid=2 src=freelist-trunk-tail pg=4 @0x3f98
+        id            = 2
+        thread_id     = 2
+        sender_id     = 2
+        body          = "Yep, 10am. I'll bring the test device."
+        ts            = 1700000074
+        is_read       = 1
+[live] messages rowid=3 src=freelist-trunk-tail pg=4 @0x3f65
+        id            = 3
+        thread_id     = 3
+        sender_id     = 3
+        body          = 'Did the disk image finish acquiring?'
+        ts            = 1700000111
+        is_read       = 1
+[live] messages rowid=4 src=freelist-trunk-tail pg=4 @0x3f2f
+        id            = 4
+        thread_id     = 4
+        sender_id     = 4
+        body          = 'Hash verified, chain of custody logged.'
+        ts            = 1700000148
+        is_read       = 1
+[live] messages rowid=5 src=freelist-trunk-tail pg=4 @0x3ef8
+        id            = 5
+        thread_id     = 1
+        sender_id     = 5
+        body          = "Delete the scratch copy when you're done."
+        ts            = 1700000185
+        is_read       = 1
+[live] messages rowid=6 src=freelist-trunk-tail pg=4 @0x3eca
+        id            = 6
+        thread_id     = 2
+        sender_id     = 6
+        body          = 'Reminder: parser review at 3pm.'
+        ts            = 1700000222
+        is_read       = 1
+[live] messages rowid=7 src=freelist-trunk-tail pg=4 @0x3e9b
+        id            = 7
+        thread_id     = 3
+        sender_id     = 1
+        body          = 'Can you share the freelist notes?'
+        ts            = 1700000259
+        is_read       = 1
+[live] messages rowid=8 src=freelist-trunk-tail pg=4 @0x3e6e
+        id            = 8
+        thread_id     = 4
+        sender_id     = 2
+        body          = 'Sent them to the shared drive.'
+        ts            = 1700000296
+        is_read       = 1
+[live] messages rowid=9 src=freelist-trunk-tail pg=4 @0x3e3e
+        id            = 9
+        thread_id     = 1
+        sender_id     = 3
+        body          = 'Lunch at the new place by the lab?'
+        ts            = 1700000333
+        is_read       = 1
+[live] messages rowid=10 src=freelist-trunk-tail pg=4 @0x3e0e
+        id            = 10
+        thread_id     = 2
+        sender_id     = 4
+        body          = "Can't today, writing up findings."
+        ts            = 1700000370
+        is_read       = 1
+[live] messages rowid=11 src=freelist-trunk-tail pg=4 @0x3de8
+        id            = 11
+        thread_id     = 3
+        sender_id     = 5
+        body          = 'No worries, rain check.'
+        ts            = 1700000407
+        is_read       = 1
+[live] messages rowid=12 src=freelist-trunk-tail pg=4 @0x3db1
+        id            = 12
+        thread_id     = 4
+        sender_id     = 6
+        body          = 'Did you see the WAL behaviour I flagged?'
+        ts            = 1700000444
+        is_read       = 1
+[live] messages rowid=13 src=freelist-trunk-tail pg=4 @0x3d7b
+        id            = 13
+        thread_id     = 1
+        sender_id     = 1
+        body          = 'The superseded frames still had the rows.'
+        ts            = 1700000481
+        is_read       = 1
+[live] messages rowid=14 src=freelist-trunk-tail pg=4 @0x3d48
+        id            = 14
+        thread_id     = 2
+        sender_id     = 2
+        body          = "That's going straight in the report."
+        ts            = 1700000518
+        is_read       = 1
+[live] messages rowid=15 src=freelist-trunk-tail pg=4 @0x3d10
+        id            = 15
+        thread_id     = 3
+        sender_id     = 3
+        body          = 'Re-run the carve with the new signatures.'
+        ts            = 1700000555
+        is_read       = 1
+[live] messages rowid=16 src=freelist-trunk-tail pg=4 @0x3cda
+        id            = 16
+        thread_id     = 4
+        sender_id     = 4
+        body          = 'Results look clean, no false positives.'
+        ts            = 1700000592
+        is_read       = 1
+[live] messages rowid=17 src=freelist-trunk-tail pg=4 @0x3cb1
+        id            = 17
+        thread_id     = 1
+        sender_id     = 5
+        body          = 'Approved the PR, nice work.'
+        ts            = 1700000629
+        is_read       = 1
+[live] messages rowid=18 src=freelist-trunk-tail pg=4 @0x3c88
+        id            = 18
+        thread_id     = 2
+        sender_id     = 6
+        body          = 'Coffee before the standup?'
+        ts            = 1700000666
+        is_read       = 1
+[live] messages rowid=19 src=freelist-trunk-tail pg=4 @0x3c5b
+        id            = 19
+        thread_id     = 3
+        sender_id     = 1
+        body          = 'Closing the ticket, thanks all.'
+        ts            = 1700000703
+        is_read       = 1
+[live] messages rowid=20 src=freelist-trunk-tail pg=4 @0x3c27
+        id            = 20
+        thread_id     = 4
+        sender_id     = 2
+        body          = 'Backup of the evidence drive is done.'
+        ts            = 1700000740
+        is_read       = 1
+[DEL] messages rowid=75 src=freelist-trunk-tail pg=4 @0x3bf4
+        id            = 75
+        thread_id     = 3
+        sender_id     = 3
+        body          = 'Did the disk image finish acquiring?'
+        ts            = 1700002775
+        is_read       = 1
+[DEL] messages rowid=76 src=freelist-trunk-tail pg=4 @0x3bbe
+        id            = 76
+        thread_id     = 4
+        sender_id     = 4
+        body          = 'Hash verified, chain of custody logged.'
+        ts            = 1700002812
+        is_read       = 1
+[DEL] messages rowid=77 src=freelist-trunk-tail pg=4 @0x3b87
+        id            = 77
+        thread_id     = 1
+        sender_id     = 5
+        body          = "Delete the scratch copy when you're done."
+        ts            = 1700002849
+        is_read       = 1
+[DEL] messages rowid=78 src=freelist-trunk-tail pg=4 @0x3b59
+        id            = 78
+        thread_id     = 2
+        sender_id     = 6
+        body          = 'Reminder: parser review at 3pm.'
+        ts            = 1700002886
+        is_read       = 1
+[DEL] messages rowid=79 src=freelist-trunk-tail pg=4 @0x3b2a
+        id            = 79
+        thread_id     = 3
+        sender_id     = 1
+        body          = 'Can you share the freelist notes?'
+        ts            = 1700002923
+        is_read       = 1
+[DEL] messages rowid=80 src=freelist-trunk-tail pg=4 @0x3afd
+        id            = 80
+        thread_id     = 4
+        sender_id     = 2
+        body          = 'Sent them to the shared drive.'
+        ts            = 1700002960
+        is_read       = 1
+[DEL] messages rowid=81 src=freelist-leaf pg=5 @0x4000
+        id            = 81
+        thread_id     = 1
+        sender_id     = 3
+        body          = 'Lunch at the new place by the lab?'
+        ts            = 1700002997
+        is_read       = 1
+[DEL] messages rowid=82 src=freelist-leaf pg=5 @0x4000
+        id            = 82
+        thread_id     = 2
+        sender_id     = 4
+        body          = "Can't today, writing up findings."
+        ts            = 1700003034
+        is_read       = 1
+[DEL] messages rowid=83 src=freelist-leaf pg=5 @0x4000
+        id            = 83
+        thread_id     = 3
+        sender_id     = 5
+        body          = 'No worries, rain check.'
+        ts            = 1700003071
+        is_read       = 1
+[DEL] messages rowid=84 src=freelist-leaf pg=5 @0x4000
+        id            = 84
+        thread_id     = 4
+        sender_id     = 6
+        body          = 'Did you see the WAL behaviour I flagged?'
+        ts            = 1700003108
+        is_read       = 1
+[DEL] messages rowid=85 src=freelist-leaf pg=5 @0x4000
+        id            = 85
+        thread_id     = 1
+        sender_id     = 1
+        body          = 'The superseded frames still had the rows.'
+        ts            = 1700003145
+        is_read       = 1
+[DEL] messages rowid=86 src=freelist-leaf pg=5 @0x4000
+        id            = 86
+        thread_id     = 2
+        sender_id     = 2
+        body          = "That's going straight in the report."
+        ts            = 1700003182
+        is_read       = 1
+[DEL] messages rowid=87 src=freelist-leaf pg=5 @0x4000
+        id            = 87
+        thread_id     = 3
+        sender_id     = 3
+        body          = 'Re-run the carve with the new signatures.'
+        ts            = 1700003219
+        is_read       = 1
+[DEL] messages rowid=88 src=freelist-leaf pg=5 @0x4000
+        id            = 88
+        thread_id     = 4
+        sender_id     = 4
+        body          = 'Results look clean, no false positives.'
+        ts            = 1700003256
+        is_read       = 1
+[DEL] messages rowid=89 src=freelist-leaf pg=5 @0x4000
+        id            = 89
+        thread_id     = 1
+        sender_id     = 5
+        body          = 'Approved the PR, nice work.'
+        ts            = 1700003293
+        is_read       = 1
+[DEL] messages rowid=90 src=freelist-leaf pg=5 @0x4000
+        id            = 90
+        thread_id     = 2
+        sender_id     = 6
+        body          = 'Coffee before the standup?'
+        ts            = 1700003330
+        is_read       = 1
+[DEL] messages rowid=91 src=freelist-leaf pg=5 @0x4000
+        id            = 91
+        thread_id     = 3
+        sender_id     = 1
+        body          = 'Closing the ticket, thanks all.'
+        ts            = 1700003367
+        is_read       = 1
+[DEL] messages rowid=92 src=freelist-leaf pg=5 @0x4000
+        id            = 92
+        thread_id     = 4
+        sender_id     = 2
+        body          = 'Backup of the evidence drive is done.'
+        ts            = 1700003404
+        is_read       = 1
+[DEL] messages rowid=93 src=freelist-leaf pg=5 @0x4000
+        id            = 93
+        thread_id     = 1
+        sender_id     = 3
+        body          = 'Timeline lines up with the logs.'
+        ts            = 1700003441
+        is_read       = 1
+[DEL] messages rowid=94 src=freelist-leaf pg=5 @0x4000
+        id            = 94
+        thread_id     = 2
+        sender_id     = 4
+        body          = "Let's sync after the review."
+        ts            = 1700003478
+        is_read       = 1
+[DEL] messages rowid=95 src=freelist-leaf pg=5 @0x4000
+        id            = 95
+        thread_id     = 3
+        sender_id     = 5
+        body          = 'Pushed the fix, please retest.'
+        ts            = 1700003515
+        is_read       = 1
+[DEL] messages rowid=96 src=freelist-leaf pg=5 @0x4000
+        id            = 96
+        thread_id     = 4
+        sender_id     = 6
+        body          = 'Heading out, talk tomorrow.'
+        ts            = 1700003552
+        is_read       = 1
+[DEL] messages rowid=97 src=freelist-leaf pg=5 @0x4000
+        id            = 97
+        thread_id     = 1
+        sender_id     = 1
+        body          = 'Are we still on for the demo tomorrow?'
+        ts            = 1700003589
+        is_read       = 1
+[DEL] messages rowid=98 src=freelist-leaf pg=5 @0x4000
+        id            = 98
+        thread_id     = 2
+        sender_id     = 2
+        body          = "Yep, 10am. I'll bring the test device."
+        ts            = 1700003626
+        is_read       = 1
+[DEL] messages rowid=99 src=freelist-leaf pg=5 @0x4000
+        id            = 99
+        thread_id     = 3
+        sender_id     = 3
+        body          = 'Did the disk image finish acquiring?'
+        ts            = 1700003663
+        is_read       = 1
+[DEL] messages rowid=100 src=freelist-leaf pg=5 @0x4000
+        id            = 100
+        thread_id     = 4
+        sender_id     = 4
+        body          = 'Hash verified, chain of custody logged.'
+        ts            = 1700003700
+        is_read       = 1
+[DEL] messages rowid=101 src=freelist-leaf pg=5 @0x4000
+        id            = 101
+        thread_id     = 1
+        sender_id     = 5
+        body          = "Delete the scratch copy when you're done."
+        ts            = 1700003737
+        is_read       = 1
+[DEL] messages rowid=102 src=freelist-leaf pg=5 @0x4000
+        id            = 102
+        thread_id     = 2
+        sender_id     = 6
+        body          = 'Reminder: parser review at 3pm.'
+        ts            = 1700003774
+        is_read       = 1
+[DEL] messages rowid=103 src=freelist-leaf pg=5 @0x4000
+        id            = 103
+        thread_id     = 3
+        sender_id     = 1
+        body          = 'Can you share the freelist notes?'
+        ts            = 1700003811
+        is_read       = 1
+[DEL] messages rowid=104 src=freelist-leaf pg=5 @0x4000
+        id            = 104
+        thread_id     = 4
+        sender_id     = 2
+        body          = 'Sent them to the shared drive.'
+        ts            = 1700003848
+        is_read       = 1
+[DEL] messages rowid=105 src=freelist-leaf pg=5 @0x4000
+        id            = 105
+        thread_id     = 1
+        sender_id     = 3
+        body          = 'Lunch at the new place by the lab?'
+        ts            = 1700003885
+        is_read       = 1
+[DEL] messages rowid=106 src=freelist-leaf pg=5 @0x4000
+        id            = 106
+        thread_id     = 2
+        sender_id     = 4
+        body          = "Can't today, writing up findings."
+        ts            = 1700003922
+        is_read       = 1
+[DEL] messages rowid=107 src=freelist-leaf pg=5 @0x4000
+        id            = 107
+        thread_id     = 3
+        sender_id     = 5
+        body          = 'No worries, rain check.'
+        ts            = 1700003959
+        is_read       = 1
+[DEL] messages rowid=108 src=freelist-leaf pg=5 @0x4000
+        id            = 108
+        thread_id     = 4
+        sender_id     = 6
+        body          = 'Did you see the WAL behaviour I flagged?'
+        ts            = 1700003996
+        is_read       = 1
+[DEL] messages rowid=109 src=freelist-leaf pg=5 @0x4000
+        id            = 109
+        thread_id     = 1
+        sender_id     = 1
+        body          = 'The superseded frames still had the rows.'
+        ts            = 1700004033
+        is_read       = 1
+[DEL] messages rowid=110 src=freelist-leaf pg=5 @0x4000
+        id            = 110
+        thread_id     = 2
+        sender_id     = 2
+        body          = "That's going straight in the report."
+        ts            = 1700004070
+        is_read       = 1
+[DEL] messages rowid=111 src=freelist-leaf pg=5 @0x4000
+        id            = 111
+        thread_id     = 3
+        sender_id     = 3
+        body          = 'Re-run the carve with the new signatures.'
+        ts            = 1700004107
+        is_read       = 1
+[DEL] messages rowid=112 src=freelist-leaf pg=5 @0x4000
+        id            = 112
+        thread_id     = 4
+        sender_id     = 4
+        body          = 'Results look clean, no false positives.'
+        ts            = 1700004144
+        is_read       = 1
+[DEL] messages rowid=113 src=freelist-leaf pg=5 @0x4000
+        id            = 113
+        thread_id     = 1
+        sender_id     = 5
+        body          = 'Approved the PR, nice work.'
+        ts            = 1700004181
+        is_read       = 1
+[DEL] messages rowid=114 src=freelist-leaf pg=5 @0x4000
+        id            = 114
+        thread_id     = 2
+        sender_id     = 6
+        body          = 'Coffee before the standup?'
+        ts            = 1700004218
+        is_read       = 1
+[DEL] messages rowid=115 src=freelist-leaf pg=5 @0x4000
+        id            = 115
+        thread_id     = 3
+        sender_id     = 1
+        body          = 'Closing the ticket, thanks all.'
+        ts            = 1700004255
+        is_read       = 1
+[DEL] messages rowid=116 src=freelist-leaf pg=5 @0x4000
+        id            = 116
+        thread_id     = 4
+        sender_id     = 2
+        body          = 'Backup of the evidence drive is done.'
+        ts            = 1700004292
+        is_read       = 1
+[DEL] messages rowid=117 src=freelist-leaf pg=5 @0x4000
+        id            = 117
+        thread_id     = 1
+        sender_id     = 3
+        body          = 'Timeline lines up with the logs.'
+        ts            = 1700004329
+        is_read       = 1
+[DEL] messages rowid=118 src=freelist-leaf pg=5 @0x4000
+        id            = 118
+        thread_id     = 2
+        sender_id     = 4
+        body          = "Let's sync after the review."
+        ts            = 1700004366
+        is_read       = 1
+[DEL] messages rowid=119 src=freelist-leaf pg=5 @0x4000
+        id            = 119
+        thread_id     = 3
+        sender_id     = 5
+        body          = 'Pushed the fix, please retest.'
+        ts            = 1700004403
+        is_read       = 1
+[DEL] messages rowid=120 src=freelist-leaf pg=5 @0x4000
+        id            = 120
+        thread_id     = 4
+        sender_id     = 6
+        body          = 'Heading out, talk tomorrow.'
+        ts            = 1700004440
+        is_read       = 1
+[live] messages rowid=121 src=freelist-leaf pg=5 @0x4000
+        id            = 121
+        thread_id     = 1
+        sender_id     = 1
+        body          = 'Are we still on for the demo tomorrow?'
+        ts            = 1700004477
+        is_read       = 1
+[live] messages rowid=122 src=freelist-leaf pg=5 @0x4000
+        id            = 122
+        thread_id     = 2
+        sender_id     = 2
+        body          = "Yep, 10am. I'll bring the test device."
+        ts            = 1700004514
+        is_read       = 1
+[live] messages rowid=123 src=freelist-leaf pg=5 @0x4000
+        id            = 123
+        thread_id     = 3
+        sender_id     = 3
+        body          = 'Did the disk image finish acquiring?'
+        ts            = 1700004551
+        is_read       = 1
+[live] messages rowid=124 src=freelist-leaf pg=5 @0x4000
+        id            = 124
+        thread_id     = 4
+        sender_id     = 4
+        body          = 'Hash verified, chain of custody logged.'
+        ts            = 1700004588
+        is_read       = 1
+[live] messages rowid=125 src=freelist-leaf pg=5 @0x4000
+        id            = 125
+        thread_id     = 1
+        sender_id     = 5
+        body          = "Delete the scratch copy when you're done."
+        ts            = 1700004625
+        is_read       = 1
+[live] messages rowid=126 src=freelist-leaf pg=5 @0x4000
+        id            = 126
+        thread_id     = 2
+        sender_id     = 6
+        body          = 'Reminder: parser review at 3pm.'
+        ts            = 1700004662
+        is_read       = 1
+[live] messages rowid=127 src=freelist-leaf pg=5 @0x4000
+        id            = 127
+        thread_id     = 3
+        sender_id     = 1
+        body          = 'Can you share the freelist notes?'
+        ts            = 1700004699
+        is_read       = 1
+[live] messages rowid=128 src=freelist-leaf pg=5 @0x4000
+        id            = 128
+        thread_id     = 4
+        sender_id     = 2
+        body          = 'Sent them to the shared drive.'
+        ts            = 1700004736
+        is_read       = 1
+[live] messages rowid=129 src=freelist-leaf pg=5 @0x4000
+        id            = 129
+        thread_id     = 1
+        sender_id     = 3
+        body          = 'Lunch at the new place by the lab?'
+        ts            = 1700004773
+        is_read       = 1
+[live] messages rowid=130 src=freelist-leaf pg=5 @0x4000
+        id            = 130
+        thread_id     = 2
+        sender_id     = 4
+        body          = "Can't today, writing up findings."
+        ts            = 1700004810
+        is_read       = 1
+[DEL] messages rowid=300 src=wal-frame pg=3 @0x0
+        id            = 300
+        thread_id     = 1
+        sender_id     = 1
+        body          = 'WAL: secret plan, do not log'
+        ts            = 5000
+        is_read       = 0
+------------------------------------------------------------------------------

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlite-recovery"
+version = "0.1.0"
+description = "Recover deleted records from SQLite databases (freelist, WAL, freeblock carving)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+keywords = ["forensics", "dfir", "sqlite", "data-recovery", "carving", "mobile-forensics"]
+# No runtime dependencies — pure Python standard library by design.
+dependencies = []
+
+[project.scripts]
+sqlite-recovery = "sqlite_recovery.cli:main"
+
+[tool.setuptools]
+packages = ["sqlite_recovery"]
